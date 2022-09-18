@@ -5,3 +5,7 @@
 - View: React
 - Styling: Tailwind
 - ORM: Prisma
+
+## Development
+
+- Create a Git branch using the format `<username>/my-feature`
