@@ -14,6 +14,12 @@
 - Create feature branches for your in-progress features and using the format `<username>/my-feature`
 - Commit messages should follow the [Conventional Commits](https://www.conventionalcommits.org/) specification as much as possible
 
+### Directory Structure
+
+TBD
+
+## Front End
+
 ### React
 
 - `Props` should be `Readonly`
