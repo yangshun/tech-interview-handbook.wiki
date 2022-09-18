@@ -8,10 +8,21 @@
 
 ## Development
 
-- Create a Git branch using the format `<username>/my-feature`
+### Git Model
+
+- `main` is release branch and should remain stable at all times
+- Create feature branches for your in-progress features and using the format `<username>/my-feature`
 
 ### React
 
 - `Props` should be `Readonly`
 - `Props` should be sorted alphabetically
 - `Props` should be destructured in the component function declaration
+
+### Form Library
+
+TBD
+
+### Data Querying Library
+
+TBD
