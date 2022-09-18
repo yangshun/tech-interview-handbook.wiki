@@ -8,11 +8,25 @@
 
 ## Development
 
-### Git Model
+### Git
 
 - `main` is release branch and should remain stable at all times
-- Create feature branches for your in-progress features and using the format `<username>/my-feature`
+- Create feature branches for your in-progress features and using the format `<username>/my-feature` (doesn't have to be your GitHub username, just use something identifiable and be consistent about it)
 - Commit messages should follow the [Conventional Commits](https://www.conventionalcommits.org/) specification as much as possible
+- Squash commits into a single commit before merging into `main`
+- Delete your branch after merging into `main`
+
+### Editor
+
+- VS Code is the recommended IDE due to it's superb support for TypeScript
+- Install the following extensions for VS Code, or find the equivalents for your IDE:
+  - [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+  - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+  - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+  - [Stylelint](https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint)
+  - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
+  - [Optional: Tailwind Docs](https://marketplace.visualstudio.com/items?itemName=austenc.tailwind-docs)
+- Use Workspace settings as source of truth for VS Code
 
 ### Directory Structure
 
