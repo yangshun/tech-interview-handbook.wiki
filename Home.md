@@ -12,6 +12,7 @@
 
 - `main` is release branch and should remain stable at all times
 - Create feature branches for your in-progress features and using the format `<username>/my-feature`
+- Commit messages should follow the [Conventional Commits](https://www.conventionalcommits.org/) specification as much as possible
 
 ### React
 
