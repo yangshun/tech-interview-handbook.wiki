@@ -1,10 +1,17 @@
-## Architecture
+## Tech Stack
 
-- Monorepo: Turborepo
-- App: Next.js 
-- View: React
-- Styling: Tailwind
-- ORM: Prisma
+| Area | Choice | What is it |
+| --- | --- | --- |
+| Monorepo | [Turborepo](https://turborepo.org) | High-performance build system that allows you to break a repo into multiple smaller packages |
+| Language | [TypeScript](https://www.typescriptlang.org/) | Statically typed JavaScript |
+| View | [React](https://reactjs.org) | Most popular UI library |
+| App Framework | [Next.js](https://nextjs.org) | React meta framework that has multiple ways of rendering |
+| Styling | [Tailwind CSS](https://tailwindcss.com) | Rapidly build modern websites without ever leaving your HTML |
+| Data Fetching | [React Query](https://tanstack.com/query) | A pretty sophisticated data fetching library |
+| Auth | [NextAuth.js](https://next-auth.js.org) | Authentication for Next.js, supports many OAuth options |
+| Type Safety | [tRPC](https://trpc.io/) | End-to-end typesafe APIs made easy |
+| ORM | [Prisma](https://prisma.io) | Next-generation Node.js and TypeScript ORM |
+| Database | [PostgreSQL](https://www.postgresql.org/) | Popular open source relational database |
 
 ## Development
 
