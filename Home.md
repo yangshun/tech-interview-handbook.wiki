@@ -45,6 +45,7 @@ cp apps/portal/.env.local apps/portal.env
 
 - `main` is release branch and should remain stable at all times.
 - Create feature branches for your in-progress features and using the format `<username>/my-feature` (doesn't have to be your GitHub username, just use something identifiable and be consistent about it).
+- Before merging/pushing to `main`, ensure that running `yarn ci` in the root directory doesn't show any errors.
 - We use a variation of [Conventional Commits](https://www.conventionalcommits.org/) specification for commit messages:
  - Use `[feat] my commit message` instead of `feat: my commit message`.
  - Prefix the commit message with the project. E.g. `[resumes][feat] foobar`, `[offers][fix] foobar`, `[questions][refactor] foobar`.
@@ -98,9 +99,14 @@ You should spend most of the time building within `/apps/portal`. New dependenci
 
 ### React
 
-- `Props` should be `Readonly`
+- `Props` should be `Readonly`.
 - `Props` should be sorted alphabetically.
 - `Props` should be destructured in the component function declaration.
+
+### Styling
+
+- Use components as much as possible, rather than Tailwind classes.
+- TODO
 
 ### Data Fetching
 
