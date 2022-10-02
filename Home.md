@@ -31,6 +31,7 @@
   - [TypeScript Importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter)
   - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
   - [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+  - [Prisma](https://marketplace.visualstudio.com/items?itemName=prisma.prisma)
   - [Stylelint](https://marketplace.visualstudio.com/items?itemName=stylelint.vscode-stylelint)
   - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker)
   - [Optional: Tailwind Docs](https://marketplace.visualstudio.com/items?itemName=austenc.tailwind-docs)
@@ -42,16 +43,49 @@ TBD
 
 ## Front End
 
+### Next.js
+
+- For most imports, use `~/` which is an alias for the `apps/portal/src` instead of relative paths.
+
 ### React
 
 - `Props` should be `Readonly`
 - `Props` should be sorted alphabetically
 - `Props` should be destructured in the component function declaration
 
+### Data Querying Library
+
+React Query.
+
 ### Form Library
 
 TBD
 
-### Data Querying Library
+## Back End
 
-TBD
+### Data Model: Prisma
+
+We use [Prisma](https://www.prisma.io/docs), which is an ORM for JavaScript/TypeScript applications. Make sure you have the [Prisma VS Code extension](https://marketplace.visualstudio.com/items?itemName=prisma.prisma) installed, which gives you autocompletion and formatting of the `.prisma` files.
+
+- Naming
+  - Namespace/Prefix your models per project (e.g. `ResumeSomething`, `OfferSomething`, `QuestionSomething`).
+  - `enum` values should be written using UPPER_SNAKE_CASE.
+  - Look around and see the existing schema fields and try to be consistent about field naming, even across projects.
+- Fields
+  - Use camelCase for fields in `schema.prisma`. If you see some snake_case fields in `Account`, that's because of the requirements of NextAuth.js, and they are exceptions.
+  - Use `cuid()` for ids, don't use `autoincrement()`. We don't want to reveal how many rows there are in a table.
+
+#### Prisma Studio
+
+In case you want to have an admin view of your database, run `yarn prisma studio` which will run an admin web app on http://localhost:5555.
+
+### Server API calls: tRPC
+
+- userIds for creator fields should always come from the session, not from a parameter.
+- Prisma doesn’t have ACL (access control list), so we need to manually implement permissioning in tRPC routing code.
+
+### Database
+
+Set up your own PostgreSQL database and update the `DATABASE_URL` field within the `.env` file.
+
+Run `prisma migrate dev` if it's your first time.
