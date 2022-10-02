@@ -86,6 +86,17 @@ In case you want to have an admin view of your database, run `yarn prisma studio
 
 ### Database
 
-Set up your own PostgreSQL database and update the `DATABASE_URL` field within the `.env` file.
+Set up your own local PostgreSQL database and update the `DATABASE_URL` field within the `.env` file.
 
-Run `prisma migrate dev` if it's your first time.
+#### Setting up
+
+Run `prisma migrate dev` if it's your first time. 
+
+#### Changing schema
+
+1. After you change `schema.prisma`, run `prisma migrate`. Prisma will generate migration files for you and make the changes in your local database.
+1. Ping @yangshun to productionize any changes.
+
+## Auth
+
+We're using [NextAuth.js](https://next-auth.js.org) which has integrations with many auth providers for Next.js and is super handy. Most of the time you won't need to mess with authentication since it's already done. But if you need to, here's [NextAuth.js' official demo site](https://next-auth-example.vercel.app/) and the [source code on GitHub](https://github.com/nextauthjs/next-auth-example).
