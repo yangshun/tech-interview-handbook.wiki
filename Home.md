@@ -10,7 +10,7 @@ yarn
 
 ### Set up the `.env` file
 
-Make a copy of `apps/portal/.env.example` to `apps/portal.env`. This is the environment config that is used by the TIH Portal Next.js app.
+Make a copy of `apps/portal/.env.example` to `apps/portal/.env`. This is the environment config that is used by the TIH Portal Next.js app.
 
 ```sh
 cp apps/portal/.env.example apps/portal.env
