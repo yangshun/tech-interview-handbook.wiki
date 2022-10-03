@@ -13,7 +13,7 @@ yarn
 Make a copy of `apps/portal/.env.example` to `apps/portal.env`. This is the environment config that is used by the TIH Portal Next.js app.
 
 ```sh
-cp apps/portal/.env.local apps/portal.env
+cp apps/portal/.env.example apps/portal.env
 ```
 
 - `DATABASE_URL`: You will need to have a PostgreSQL database already running and add in the password. You can use [Supabase](https://supabase.com/) to spin up a managed PostgreSQL database quickly if you don't want to bother with setting up local databases.
