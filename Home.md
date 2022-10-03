@@ -137,8 +137,11 @@ In case you want to have an admin view of your database, run `yarn prisma studio
 
 ### Server API calls: tRPC
 
+We're using [tRPC v9](https://trpc.io/docs/v9/). Check that you're looking at the right version of the docs because v10 is quite different.
+
 - `userId`s for creator fields should always come from the session, not from a parameter.
-- Prisma doesn’t have ACL (access control list), so we need to manually implement permissioning in tRPC routing code.
+- Prisma doesn’t have ACL (access control list), so we need to manually implement permissions in tRPC routing code.
+- Handle errors properly. Refer to [error docs](https://trpc.io/docs/v9/error-handling).
 
 ### Database
 
@@ -151,7 +154,7 @@ Run `prisma migrate dev` if it's your first time.
 #### Changing schema
 
 1. After you change `schema.prisma`, run `prisma migrate`. Prisma will generate migration files for you and make the changes in your local database.
-1. Ping @yangshun to productionize any changes.
+1. Ping @yangshun for now to productionize any changes.
 
 ## Auth
 
