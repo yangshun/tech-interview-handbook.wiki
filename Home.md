@@ -21,6 +21,8 @@ cp apps/portal/.env.example apps/portal/.env
 
 ### Run the app locally
 
+At the root of the repository:
+
 - `yarn dev`: Runs just `app/portal`. Most of the time you'll only need this. Open `http://localhost:3000` to access the app.
 - `yarn dev:ui`: Runs just `app/storybook. Runs the local Storybook environment.
 
@@ -149,11 +151,11 @@ Set up your own local PostgreSQL database and update the `DATABASE_URL` field wi
 
 #### Setting up
 
-Run `prisma migrate dev` if it's your first time. 
+Running `prisma migrate dev` in `apps/portal` updates the database specified in `.env` with the latest changes. You will need to run the command if it's your first time setting up the database and every time `schema.prisma` changes.
 
 #### Changing schema
 
-1. After you change `schema.prisma`, run `prisma migrate`. Prisma will generate migration files for you and make the changes in your local database.
+1. After you change `schema.prisma`, run `prisma migrate dev` in `apps/portal`. Prisma will generate migration files for you and make the changes to your local database.
 1. Ping @yangshun for now to productionize any changes.
 
 ## Auth
