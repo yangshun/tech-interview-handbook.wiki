@@ -108,7 +108,15 @@ You should spend most of the time building within `/apps/portal`. New dependenci
 ### Styling
 
 - Use components as much as possible, rather than Tailwind classes.
-- TODO
+- Color guidelines:
+  - Use semantic colors where available:
+    - Use `primary` instead of `purple`/`indigo` (e.g. `text-primary-500` over `text-indigo-500`. This is so that we can change all the colors anytime by changing the Tailwind config.
+    - Other available colors:
+      - `danger` (red)
+      - `success` (green)
+      - `warning` (yellow)
+      - `info` (blue)
+  - Use `slate` instead of `gray` as that's our preferred shade of gray.
 
 ### Data Fetching
 
