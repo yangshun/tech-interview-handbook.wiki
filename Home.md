@@ -189,7 +189,9 @@ function MyComponent() {
     <button onClick={() => {
       // Reference: https://developers.google.com/analytics/devguides/collection/gtagjs/events
       event({
-        action: 'button_click',
+        // Prefix with your action strings with your product name
+        // because eventually we'll combine all the events into measurement ID.
+        action: 'offers.button_click',
         category: 'engagement',
         label: 'Click Me',
       });
