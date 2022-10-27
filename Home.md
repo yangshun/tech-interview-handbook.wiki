@@ -172,7 +172,12 @@ We're using [NextAuth.js](https://next-auth.js.org) which has integrations with 
 
 ## Google Analytics
 
-Configure your product's Google Analytics 4 (GA4) measurement ID in your product config.
+### Setting Up
+
+1. Configure your product's Google Analytics 4 (GA4) measurement ID in your product config.
+1. Note that we disable GA logging during development, comment out the `process.env.NODE_ENV === 'development'` checks in `GoogleAnalytics.tsx` if you want to test during development.
+
+### Logging Events
 
 ```js
 import { useGoogleAnalytics } from '~/components/global/GoogleAnalytics';
@@ -193,5 +198,4 @@ function MyComponent() {
     </button>
   </div>
 }
-
 ```
