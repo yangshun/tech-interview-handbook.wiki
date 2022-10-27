@@ -175,7 +175,7 @@ We're using [NextAuth.js](https://next-auth.js.org) which has integrations with 
 ### Setting Up
 
 1. Configure your product's Google Analytics 4 (GA4) measurement ID in your product config.
-1. Note that we disable GA logging during development, comment out the `process.env.NODE_ENV === 'development'` checks in `GoogleAnalytics.tsx` if you want to test during development.
+1. Note that GA logging is disabled during development by default. If you want to test the logging during development, comment out the `process.env.NODE_ENV === 'development'` checks in `GoogleAnalytics.tsx`.
 
 ### Logging Events
 
