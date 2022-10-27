@@ -169,3 +169,29 @@ Running `prisma migrate dev` in `apps/portal` updates the database specified in 
 ## Auth
 
 We're using [NextAuth.js](https://next-auth.js.org) which has integrations with many auth providers for Next.js and is super handy. Most of the time you won't need to mess with authentication since it's already done. But if you need to, here's [NextAuth.js' official demo site](https://next-auth-example.vercel.app/) and the [source code on GitHub](https://github.com/nextauthjs/next-auth-example).
+
+## Google Analytics
+
+Configure your product's Google Analytics 4 (GA4) measurement ID in your product config.
+
+```js
+import { useGoogleAnalytics } from '~/components/global/GoogleAnalytics';
+
+function MyComponent() {
+  const { event } = useGoogleAnalytics();
+
+  return <div>
+    <button onClick={() => {
+      // Reference: https://developers.google.com/analytics/devguides/collection/gtagjs/events
+      event({
+        action: 'button_click',
+        category: 'engagement',
+        label: 'Click Me',
+      });
+    }}>
+      Click Me
+    </button>
+  </div>
+}
+
+```
