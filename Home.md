@@ -24,7 +24,7 @@ cp apps/portal/.env.example apps/portal/.env
 At the root of the repository:
 
 - `yarn dev`: Runs just `app/portal`. Most of the time you'll only need this. Open `http://localhost:3000` to access the app.
-- `yarn dev:ui`: Runs just `app/storybook. Runs the local Storybook environment.
+- `yarn dev:ui`: Runs just `app/storybook`. Runs the local Storybook environment.
 
 ## Tech Stack
 
