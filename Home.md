@@ -58,6 +58,7 @@ At the root of the repository:
 
 - VS Code is the recommended IDE due to it's superb support for TypeScript.
 - Install the following extensions for VS Code, or find the equivalents for your IDE:
+  - [GitLens – Git supercharged](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
   - [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
   - [TypeScript Importer](https://marketplace.visualstudio.com/items?itemName=pmneo.tsimporter)
   - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
