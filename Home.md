@@ -17,7 +17,7 @@ cp apps/portal/.env.example apps/portal/.env
 ```
 
 - `DATABASE_URL`: You will need to have a PostgreSQL database already running and add in the password. You can use [Supabase](https://supabase.com/) to spin up a managed PostgreSQL database quickly if you don't want to bother with setting up local databases.
-- `GITHUB_CLIENT_SECRET`: Ping @yangshun) for the value. 
+- `GITHUB_CLIENT_SECRET`: Ping @yangshun for the value. 
 
 ### Run the app locally
 
